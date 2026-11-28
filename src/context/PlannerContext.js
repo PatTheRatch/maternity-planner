@@ -7,7 +7,8 @@ export function PlannerProvider({ children }) {
   // Step 1 (Leave)
   const [takeHome, setTakeHome] = useState('');
   const [partnerPay, setPartnerPay] = useState('');
-  const [leaveStartDate, setLeaveStartDate] = useState(null); // Date | null
+  // Default: 16 July 2026 at local noon (matches the date-picker convention).
+  const [leaveStartDate, setLeaveStartDate] = useState(() => new Date(2026, 6, 16, 12, 0, 0, 0)); // Date | null
   const [plannedReturnDate, setPlannedReturnDate] = useState(null); // Date | null
 
   const [phase1Weeks, setPhase1Weeks] = useState('26');
