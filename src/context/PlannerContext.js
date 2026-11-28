@@ -11,7 +11,7 @@ export function PlannerProvider({ children }) {
   const [leaveStartDate, setLeaveStartDate] = useState(() => new Date(2026, 6, 16, 12, 0, 0, 0)); // Date | null
   const [plannedReturnDate, setPlannedReturnDate] = useState(null); // Date | null
 
-  const [phase1Weeks, setPhase1Weeks] = useState('26');
+  const [phase1Weeks, setPhase1Weeks] = useState('18');
   const [phase1Percent, setPhase1Percent] = useState('100');
 
   const [kitDays, setKitDays] = useState('0'); // 0..10
